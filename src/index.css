@@ -1,0 +1,67 @@
+/* index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.font-body {
+  font-family: "Lato", sans-serif;
+}
+
+/* Navbar styles */
+.navbar-links li {
+  line-height: 1.5;
+}
+
+.navbar-links a {
+  display: block;
+  text-align: left;
+  padding: 0.5rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .navbar-links a {
+    padding: 0;
+  }
+  img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* About section animations */
+.animate-pulse-in {
+  animation: pulseIn 1.2s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-out 0.2s;
+  animation-fill-mode: both;
+}
+
+@keyframes pulseIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+    text-shadow: 0 0 0 transparent;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Skill tags (for Skills section) */
+li {
+  line-height: 1.5;
+}
